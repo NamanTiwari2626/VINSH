@@ -1,0 +1,27 @@
+# 1. Create your project directory
+mkdir vinsh-ai-backend
+cd vinsh-ai-backend
+
+# 2. Initialize a Node.js project
+npm init -y
+
+# 3. Install TypeScript and types for Node.js
+npm install typescript ts-node @types/node --save-dev
+
+# 4. Create a TypeScript configuration file
+npx tsc --init
+
+### Next step to install express and library
+
+# Install Express
+npm install express
+
+# Install development dependencies for Express types and auto-reloading server
+npm install @types/express nodemon --save-dev
+
+# Install other key libraries
+npm install dotenv bcryptjs jsonwebtoken cors mongoose
+npm install @types/bcryptjs @types/jsonwebtoken @types/cors --save-dev
+
+# (Highly Recommended) For data validation with TypeScript
+npm install zod
